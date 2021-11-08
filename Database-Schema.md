@@ -2,6 +2,8 @@ MVP Database Schema (based on minimum requirements)
 
 ![db_schema_makersfield](https://user-images.githubusercontent.com/11577850/140792005-f12026a1-dc35-43dc-83d2-57b6ca9933ed.png)
 
+https://dbdiagram.io/d/618961ae02cf5d186b4bd7b8
+
 Users
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
