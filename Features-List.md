@@ -17,18 +17,13 @@
 * Delete comments user made.
 * View comments created by other users.
 
-## 4. Assign Tasks
-* Assign tasks other to users in the group
-* If assigning task to only self then task will feature on user's dashboard
-* Anyone in the group can change status of task, including deletion.
+# Extra
 
-## 5. Search
-Logged in users limited to search for tasks within groups they belong to.
+## 1. Topics/Categories
+- When creating a story, users can select from a pre-configured drop-down on what category the story belongs in.
 
-## 6. Bonus Features (To be trimmed down)
-* Extend group functionality (?)
-* NPM test linked to a project that will check off tasks on TODO.
-* Extend comment functionality to tasks
-* Extend prioritization to task list
-* Add tag functionality to tasks, eg DevOps/Front End/Back End/ etc.
+## 2. Follows & Feed
+- Follow certain authors and have a feed of your followed authors on top when logged in.
 
+## 3. Search
+- Search through all available stories by name and by category.
