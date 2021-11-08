@@ -27,3 +27,6 @@
 
 ## 3. Search
 - Search through all available stories by name and by category.
+
+## 4. Bookmarks
+- Save stories to read later.
