@@ -4,7 +4,6 @@ Users
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer       | not null, pk |
-| username           | varchar   | not null              |
 | email          | varchar   | not null, unique      |
 | username       | varchar   | not null, unique      |
 | hashedPassword | bytea   | not null              |
