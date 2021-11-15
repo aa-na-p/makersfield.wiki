@@ -1,1 +1,1 @@
-Welcome to the authenticate-me wiki!
+Welcome to the makersfield wiki!
