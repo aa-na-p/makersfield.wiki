@@ -1,8 +1,8 @@
 MVP Database Schema (based on minimum requirements)
 
-![the auto show db](https://user-images.githubusercontent.com/11577850/144934751-6c381dcc-50ec-4ae5-b61d-6df2eec8032a.png)
+![db_schema_makersfield](https://user-images.githubusercontent.com/11577850/140792005-f12026a1-dc35-43dc-83d2-57b6ca9933ed.png)
 
-https://dbdiagram.io/d/61ae900c8c901501c0e382f4
+https://dbdiagram.io/d/618961ae02cf5d186b4bd7b8
 
 Users
 | column name    | data type | details               |
@@ -14,28 +14,29 @@ Users
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
 
-Photos
+Stories
 | column name          | data type | details               |
 |----------------------|-----------|-----------------------|
 | id                   | integer       | not null, pk |
-| photoUploaderId        | integer       | not null, fk |
-| photoTitle          | varchar   | not null              |
-| photoDescription       | varchar   | not null              |
-| photoUrl | varchar   | not null              |
+| storyAuthorId        | integer       | not null, fk |
+| storyHeader          | varchar   | not null              |
+| storySubHeader       | varchar   | not null              |
+| storyHeaderImageUrl | varchar   | not null              |
+| storyText            | varchar      | not null              |
 | createdAt            | timestamp | not null              |
 | updatedAt            | timestamp | not null              |
 
-- photoUploaderId references the Users table.
+- storyAuthorId references the Users table.
 
 Comments
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer       | not null, pk |
-| photoId         | integer       | not null, fk |
+| storyId         | integer       | not null, fk |
 | commentAuthorId | integer   | not null, fk |
 | commentBody     | varchar   | not null              |
 | createdAt       | timestamp | not null              |
 | updatedAt       | timestamp | not null              |
 
-- photoId references the Stories table.
+- storyId references the Stories table.
 - commentAuthorId references the Users table.
